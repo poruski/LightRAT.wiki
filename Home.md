@@ -15,8 +15,8 @@ The following functions will appear in every shell in this repository:
 
 ## Available Shells
 Several shells have already been designed for this project but not all have been prototyped. Each shell will have a different focus and, with the exception of core functions, will contain different embedded commands. The following will be made available as they are developed:
-* InQuisitor: basic LightRAT shell, currently available for windows and linux
-* Aggressor: (coming soon)
+* InQuisitor: basic LightRAT shell, currently available for windows
+* Aggress0r: lateral movement LightRAT shell, currently available for windows
 * Sentinel: (coming soon)
 * Ascendant: (coming soon)
 * Voyeur: (coming soon)
