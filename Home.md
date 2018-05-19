@@ -18,5 +18,5 @@ Several shells have already been designed for this project but not all have been
 * InQuisitor: basic LightRAT shell, currently available for windows
 * Aggress0r: lateral movement LightRAT shell, currently available for windows
 * Sentinel: (coming soon)
-* Ascendant: (coming soon)
+* Ascendant: privilege escalation LightRAT shell, currently available for windows
 * Voyeur: (coming soon)
